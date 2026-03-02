@@ -1,5 +1,3 @@
-# Life Insurance
-
 ## Nature of Life Insurance Contract
 
 A contract of insurance may be defined as the contract, whereby one party (the insurer) undertakes to pay a certain sum of money either on the death of the life assured or on the expiry of a fixed period. The definition of the life insurance contract is enlarged by Section 2(11) of the Insurance Act 1938 by including annuity business. Since, the life insurance is a contract, the undertaking on the part of the insurer is an absolute one to pay a definite sum to the beneficiary of policy at the death or an amount in instalment for a fixed period or during the lifetime.
@@ -367,4 +365,677 @@ LIC Mutual Fund in the year 1990-91 launched various types of schemes catering t
     *   **Regular Income:** The investment will be so managed as to ensure a flow of regular income consistent with safety and capital appreciation.
     *   **Growth:** Growth in income and capital will be achieved through investment planning and constant monitoring to resort to profitable switching operations.
 8.  **Tax Benefits:** The following tax benefits will be available to the sole/first individual applicant only.
-    *   (i) **Benefits under Section 80 CCB of Income Tax Act, 1961:** A deduction in computation of income under Sec. 80 CCB of the Income Tax Act, 1961, of so much of the amount invested as does not exceed the amount of ₹ 10,000/- will be allowed. Provided however, any amount invested by the assessee in the capital units in respect of which a deduction has been allowed is returned in whole or in part either by way of repurchase of such units or on the termination of the Scheme by the Mutual Fund, as the case may be, it shall be deemed to be the income of the assessee. Provided further, where a partition has taken place among the members of a Hindu Undivided Family (H.U.F) or where an association of persons has been dissolved, the person in receipt of income referred in the proviso
+    *   (i) **Benefits under Section 80 CCB of Income Tax Act, 1961:** A deduction in computation of income under Sec. 80 CCB of the Income Tax Act, 1961, of so much of the amount invested as does not exceed the amount of ₹ 10,000/- will be allowed. Provided however, any amount invested by the assessee in the capital units in respect of which a deduction has been allowed is returned in whole or in part either by way of repurchase of such units or on the termination of the Scheme by the Mutual Fund, as the case may be, it shall be deemed to be the income of the assessee. Provided further, where a partition has taken place among the members of a Hindu Undivided Family (H.U.F) or where an association of persons has been dissolved, the person in receipt of income referred in the proviso shall be deemed to be the income of the assessee.
+    *   (ii) **Benefits under Section 80L of Income Tax Act, 1961:** Permissible maximum deduction of ₹ 10,000/- from the taxable income under Sec. 80L of Income Tax Act, 1961 as follows:
+        (a) Income on Dhan 80 CCB (1) together with other income from specified securities/units/deposits etc., shall be eligible for deduction from total income upto a maximum of ₹ 7,000/- [Sec. 80L(1)(ii)].
+        (b) A further deduction from total income upto a maximum of ₹ 3,000/- is available on income from Dhan 80 CCB (1) along with income from certain other specified assets [proviso to Sec. 80L(1)(vi)].
+    *   (iii) **Wealth Tax Exemption:** Investment in Dhan 80 CCB (1) units would be entitled to exemption within the overall limit of ₹ 5,00,000/- referred to in Section 5(1) (xxvi) of Wealth Tax Act, 1957.
+    *   (iv) **Long-term Capital Gains Relief:** Under Plan C, the investor, if he sells the units after a period of three years, is eligible to the following relief under Section 48(2) of Income Tax Act, 1961.
+        1.  Total exemption of Capital Gains upto ₹ 10,000/-.
+        2.  A deduction of 60% of the Capital Gains in excess of ₹ 10,000/-.
+    *   (v) **Tax Deduction:** Under Plans A and B, there shall be no deduction of tax at source on the dividend declared. However, on repurchase of the units on termination of the scheme or otherwise by way of repurchase of the units or on termination of the scheme by the trustees as the case may be, the amount invested by the assessee as per the provisions of Section 80 CCB of Income Tax Act, 1961 shall be deemed to be the income of the assessee and tax at the rate of 20% as deducted at source.
+9.  **Termination of the Scheme:** The Mutual Fund shall terminate the scheme after 90% of the scheme period is over. The scheme may also be terminated earlier if so decided by the Trustees. The scheme is terminated when the assets will be realised and distributed among the unit holders in proportion to their total investment in Capital and Dividend Units. Thus, there would be 100% participation in capital growth.
+10. **Withdrawal:** The Units issued under the Scheme can be encashed at any time after the initial lock in period of three years is over from the date of allotment at the applicable repurchase price. No partial encashment of the Unit Certificate would however be allowed. In the event of the death of sole/first applicant, the units can be encashed even before completion of one year from the date of allotment of the units. The Units issued under the Scheme, save as provided in Sub-section (3) of Section 80 CCB of Income Tax Act, 1961, cannot be transferred, assigned or otherwise alienated.
+
+#### 2. Jeevan Akshay
+In return for purchase price paid by the purchaser, a monthly pension will be paid during the lifetime of the pensioner. The last payment would be falling due prior to the date of death of the pensioner. No medical examination is necessary to get the policy issued. Post-dated monthly cheques are sent in advance for the whole year. No existence certificate is required. Pension cheques are payable at par on all branches of the Central Bank of India and such other nationalised bank which LIC may notify. On the death of the pensioner, the amount invested by the pensioner along with an amount equal to the purchase price is refunded. The minimum amount to be invested is ₹ 10,000/-. There is no maximum limit. For every ₹ 10,000 purchase price, pension is ₹ 100/- per month. Persons aged 50 or more can avail this pension plan. Since the pension is payable monthly, the return is 12% per cent—an excellent return by any standard. The plan guarantees the return for the lifetime of the pensioner. No other investment guarantees such a high rate of return for a lifetime. The Jeevan Akshay policies also enjoy various tax benefits.
+
+#### 3. Jeevan Dhara
+Jeevan Dhara is a deferred annuity plan. The issue of annuities in respect of policies under Jeevan Dhara has been suspended from 1st December, 1990 because of the administrative difficulties in building the master records for payment of annuities on the due date. In order to enable the annuitant to get the payment on the due date, the annuity cheque has to be posted at least two weeks earlier. Since Jeevan Akshay/Jeevan Dhara payments are centralised at Zonal Offices, it means that the input forms for building master records for payment of annuities have to reach the Zonal Machine Department well in advance to allow about two weeks before the date of vesting to process it and despatch the cheques to the annuitant. In the case of policies under Salary Savings Scheme (SSS), the payment of final installment premium will be just before the date of vesting, making it impossible to build the master record in time. The delay in building of master record will be much more when there are gaps in premium payment. This is one of the reasons behind discontinuing issue of Jeevan Dhara policies. The difficulties in building the master records in time are being faced, to a lesser extent, in the case of policies where the mode is other than single premium, yearly and half-yearly. In order to obviate these difficulties, it has been decided to limit the premium paying term under Jeevan Dhara Plan to one year less than the deferment period. That is, if the deferment period is 20 years, the premium paying term will be limited to 19 years. For deferment period of 15 years, the premium paying term will be limited to 14 years. Policies with deferment period of 2 years will be issued only as Single Premium. Revival of Jeevan Dhara Policy which has been lapsed during the last year of the policy term will not be permitted because of the problems involved in preparation of cheques in time. The revised rates of annual premium for Jeevan Dhara Policies is enclosed here (Annexure). Mode of payment of premium: The premium can be paid yearly or half-yearly or Salary Savings Scheme only. Jeevan Dhara Policies under SSS: Effective from 1st December, 1990, Jeevan Dhara policies can be issued under Salary Savings Scheme. Rebate for mode of payment of premium: A rebate of 1.5% of the Tabular Premium is allowed if the mode of payment of premium is yearly. No rebate is allowed for other modes of payment. Rebate for large premium: The following rebate is allowed in case of large premium:
+
+| Mode | Rebate |
+| :--- | :--- |
+| Yearly | 1.50% |
+| Half-yearly | 1.00% |
+| Quarterly | Nil |
+
+The rebate is calculated on the portion of the instalment premium in excess of ₹ 5,000. For example, if the annual premium is ₹ 10,000, the rebate is calculated on the excess of ₹ 5,000, i.e., ₹ 5,000. The rebate is 1.5% of ₹ 5,000 = ₹ 75/-. The rebate is allowed only if the mode of payment is yearly. No rebate is allowed for other modes of payment.
+
+#### 4. Jeevan Kishor
+The salient features of the plan are as follows:
+*   **Who are eligible?** Insurance under this plan can be taken on the life of a minor child. Both male and female children are eligible. The child to be proposed for, between the ages of 1 and 17 years (last birthday) are eligible. If both parents are alive, generally father should propose. If father is not alive, the mother should propose. If parents are not alive, the legal guardian can propose. However, if the mother has income, then the mother can propose.
+*   **Commencement of Risk:** Risk will commence immediately after the completion of the deferment period or from the date of commencement of the policy or from the date of completion of 7 years of age, whichever is later. The following table will further clarify the point:
+    | Age of Child (last birthday at entry) | Risk to commence from |
+    | :--- | :--- |
+    | 1 to 4 | Policy anniversary falling immediately after completion of 7 years of age. |
+    | 5 to 10 | Second policy anniversary from the date of commencement of policy. |
+    | 11 to 14 | First policy anniversary from the date of commencement of policy. |
+    | 15 to 17 | From the date of commencement. |
+*   **Waiting Period:** The period starting from the date of commencement of the policy to the date of commencement of risk will be known as the “Waiting Period”.
+*   **Bonus:** The policy is eligible to bonus even during the waiting period. However, the bonus for the waiting period will vest only on the policy anniversary from which the risk is covered or at the end of five years from the commencement of the policy, whichever is earlier, provided the policy is then in force for full sum assured.
+*   **Vesting of the Policy:** The policy shall automatically vest in the Life Assured on the policy anniversary falling on or immediately following his/her attainment of majority.
+*   **Benefits:** The Sum Assured along with vested bonuses, if any, will be payable on maturity or on death if earlier, after the date of commencement of risk. In case of death of the Life Assured during the waiting period, i.e., before the commencement of risk, the premiums paid will be refunded.
+*   **Premium Waiver Benefit:** There is also the provision for waiving off the future premiums in the event of death of the proposer, before the child attains majority, in the event of death of the proposer. This premium waiver benefit is available subject to payment of a small additional premium and medical examination of the proposer.
+*   **Medical Examination of the child:** Medical examination will be necessary if the age of the child as on the date of proposal is less than 10 years (last birthday). Otherwise, medical examination will be necessary. Only Standard Lives will be eligible for insurance under this plan.
+*   **Other Conditions:**
+    *   (a) Minimum Term : 15 years
+    *   (b) Maximum Term : 35 years
+    *   (c) Maximum Sum Assured : ₹ 5,00,000/-, if the age (last birthday) as on the date of proposal is less than 10. In all other cases, it will be ₹ 10,00,000/-
+    *   (d) Minimum Sum Assured : ₹ 10,000/-
+    *   (e) Mode of Payment of Premium : Only Yearly
+
+#### 5. Jeevan Chhaya
+Jeevan Chhaya plan is considered to be a combination of money back and whole life policies. Under this plan, the sum assured is payable in instalments during the life time of the policy-holder. The fixed benefits under the ‘Jeevan Chhaya’ plan are:
+
+**Fixed Benefits**
+The following benefits are payable at the end of each specified year during the term of the policy:
+(i) One fourth of the sum assured at the end of each of the last 4 years of the term of the policy (i.e., if the term is 20 years, one-fourth of the sum assured will be paid each at the end of 17th, 18th, 19th and 20th year).
+(ii) Bonus for the full term on the full sum assured along with final additional bonus, if any, will be payable at the end of the term.
+
+For example, if the term of the policy is 20 years, one-fourth of the sum assured will be paid each at the end of the 17th, 18th, 19th and 20th year. The bonus for the full term of the policy along with final additional bonus, if any, will be payable at the end of 20 years.
+
+**Death Benefit**
+In addition to the above fixed benefits, one additional sum assured will be payable on the death of the policy-holder at any time during the term of the policy. In case of death, the sum assured along with the fixed benefits already paid and the bonus for the full term will be payable. The policy anniversary following the date of death will be the due date for payment of the policy amount. All premiums falling due from the policy anniversary following the date of death will be waived.
+
+For example, if the term of the policy is 21 years, one-fourth the sum assured will be paid at the end of the 18th, 19th, 20th and 21st year. If death occurs in the 10th year, the sum assured along with the fixed benefits already paid and the bonus for the full term will be payable.
+
+**Restrictions**
+The policy will be issued on the life of a person aged 18 to 50 years. The policy term will be 15 to 30 years. The policy will be issued for a minimum sum assured of ₹ 50,000/-. The policy will be issued on non-medical basis for male and female lives upto Rupees one lakh sum assured. However, if anything adverse is indicated at the time of underwriting and the case cannot be accepted under non-medical scheme, both in respect of male and female lives, normal underwriting procedures like calling for full medical report, special reports (if need be) are to be followed. In the case of female lives, the following three categories of people are eligible for insurance under this plan:
+(i) No proposal will be entertained within 3 months of the termination of pregnancy.
+(ii) In case the female life had a child, the date of birth of the child should be furnished.
+(iii) The father and mother should jointly sign a declaration regarding the date of birth of the child.
+
+**Jeevan Kishore—With Profits:** This plan is designed for the benefit of children. The policy is issued on the life of a child. The risk commences after the child attains the age of 7 years or at the end of the deferment period, whichever is later. The policy vests in the child on his attaining majority.
+
+**Jeevan Sukanya—With Profits:** This plan is designed for the benefit of girl child. The policy is issued on the life of a girl child. The risk commences after the girl child attains the age of 7 years or at the end of the deferment period, whichever is later. The policy vests in the girl child on her attaining majority.
+
+**Benefits:**
+(a) **Before the commencement of risk:** In case of death of the life assured before the commencement of risk, the premiums paid (excluding premiums for premium waiver benefit, if any) are refunded.
+(b) **After the commencement of risk:** Full sum assured along with vested bonuses is payable on death or maturity.
+
+**Premium Waiver Benefit:** In case of death of the proposer (i.e., the person paying the premium) before the life assured attains majority, all future premiums are waived. This benefit is available subject to payment of a small additional premium.
+
+**Survival Benefits:**
+(i) Full sum assured is payable on the life assured’s surviving up to the age of 20 years.
+(ii) The vested bonuses are paid on the life assured’s surviving up to the age of 20 years (and continue to vest up to the end of the policy term).
+(iii) The sum assured along with vested bonuses is payable on the life assured’s surviving till the end of the policy term.
+
+#### 6. Jeevan Shree
+Jeevan Shree plan was introduced in 1994-95. The plan is a combination of money back and endowment policies. Under this plan, the sum assured is payable in instalments during the life time of the policy-holder. The fixed benefits under the Jeevan Shree plan are as follows:
+
+**Guaranteed Additions**
+Guaranteed additions at the rate of ₹ 50/- per thousand sum assured per year for the first five years. The sum of the guaranteed additions for a policy of ₹ 1,00,000/- sum assured would be as under:
+| Age at entry (last birthday) | 35 | 40 | 45 |
+| :--- | :--- | :--- | :--- |
+| Total Guaranteed Additions | 3,00,000 | 2,50,000 | 2,00,000 |
+| Loyalty Addition, if Policy is with Profits | 1,25,000 | 1,00,000 | 75,000 |
+| Net Annual Premium Payable | 10,49,000 | 8,40,000 | 6,40,000 |
+
+The single premium policy under the above plan can be gifted to the child for his advancement by close relations. The policy can be taken even for a new born child upto 10 years of age last birthday—the age on the commencement of the policy.
+
+**Tax Benefits**
+The benefits payable under the policy are exempt in terms of section 10(10D) of Income Tax Act, 1961, “any sum received under a life insurance policy, including the sum allocated by way of bonus on such policy”. The provisions are reproduced for ready reference. The maturity proceeds in the hands of the child will be totally tax-free. The premiums are paid by the parents. They can claim tax concession under Section 88 of Income Tax Act 1961.
+
+Another attractive feature of the plan is an option available in the form of term rider for an amount not exceeding ₹ 50,000/-. This is the first time that the Corporation is granting term insurance rider to the proposer to obtain insurance cover on his life to the extent of the sum assured and the term of the policy not exceeding the term of the basic policy. This term rider will provide additional assistance to the family in the event of unfortunate death of the bread-winner. The cost of term rider is nominal as it does not involve administrative expenses. The sum assured together with the guaranteed additions and loyalty addition is payable on survival or death of the life assured. The interest in policy money by way of cash instalments may reduce the insurance protection. However, with the experience of the Corporation, the loyalty addition is likely to further improve, the full sum assured together with loyalty addition may be paid earlier by way of cash instalments depending upon the investment return on the insurance fund. Another novel feature which has been maintained viz mortality expenses at current level without any charge. In case of survival or death of the life assured, the sum assured will be paid with guaranteed additions and loyalty addition.
+
+#### 7. Jeevan Suraksha
+Jeevan Suraksha plan was introduced on 15th August, 1996. It enables individuals to provide for retirement income from a chosen date with life cover but can be surrendered under certain conditions. The plan is with life cover but can be surrendered under certain conditions. It provides minimum of 50% of the target pension to spouse on holder’s death during the deferment period. On vesting, the policy holder has the option to receive 25% of the notional cash option in lumpsum and balance in an annuity. The spouse's pension is not available under without life cover plan.
+
+#### 8. Jeevan Sneha
+Jeevan Sneha introduced on 16th June 1997 is specially designed for the benefit of women. The plan is without profits money back type plan with the added feature of guaranteed additions. Loyalty addition, encashment of survival benefit, as and when due, in-built accident cover. Free insurance cover for period of 3 years from the date of first unpaid premium provided at least 3 years’ premiums have been paid and option to receive pension in lieu of maturity benefits.
+
+#### 9. Jeevan Pramukh
+**Benefits**
+*   **Guaranteed Additions:** Guaranteed Additions @ ₹ 50/- per thousand Sum Assured for each completed year, for the first five years.
+*   **Participation in profits:** The policy shall participate in profits of the Corporation from the 6th year onwards and shall be entitled to receive bonuses declared as per the experience of the Corporation.
+*   **Maturity Benefit:** On survival to the end of the policy term, the Policy-holder shall be paid an amount equal to the Sum Assured, Guaranteed Additions and accrued vested Simple Reversionary Bonuses and Final Additional Bonus, if any.
+*   **Death Benefit:** On death of the Life Assured during the term of the policy provided the policy is in force for full Sum Assured, the Sum Assured alone with accrued Guaranteed Additions and vested Simple Reversionary Bonuses and Final Additional Bonus, if any, will be paid.
+*   **Grace period:** A grace period of 30 days will be available for payment of yearly, half-yearly or quarterly premiums and 15 days for monthly premiums.
+*   **15-day Cooling-off period:** If the policy-holder is not satisfied with the ‘Terms and Conditions’ of the policy, he/she may return the policy to us within 15 days.
+*   **Paid-up Value:** The policy will acquire paid-up value after at least 3 full year’s premiums have been paid. The paid-up value will be equal to the sum assured multiplied by the ratio of the number of premiums paid to the total number of premiums payable.
+*   **Surrender Value:** The policy can be surrendered for cash after more than one year’s premiums have been paid. The guaranteed surrender value will be 30% of the premiums paid excluding the first year’s premium and the extra premium, if any, for the first two years. The cash value of any existing guaranteed additions and vested simple reversionary bonuses, if any, will also be payable.
+*   **Revival:** The policy-holder can revive his lapsed policy by paying arrears of premium together with interest within a period of five years from the date of first unpaid premium subject to satisfactory evidence of health. The rate of interest for this purpose will be decided by the Corporation from time to time. The present rate of interest is 9% p.a.
+*   **Loan:** Loan is permissible after the policy has acquired surrender value. The rate of interest charged on such loan amount would be determined from time to time. Currently, the rate of interest is 10.5% p.a. payable half-yearly.
+*   **Payment of premium:** Premium under this policy are payable for a period of 3, 4 or 5 years. The following modes of payment of premium are allowed: Yearly, Half-yearly, Quarterly, Monthly (ECS and SSS).
+*   **Eligibility conditions and other restrictions:**
+    *   (i) Minimum Age at entry : 18 years (completed)
+    *   (ii) Maximum Age at entry : 65 years (nearer birthday)
+    *   (iii) Maximum Maturity age : 75 years (nearer birthday)
+    *   (iv) Policy Term : 10 to 25 years
+    *   (v) Sum Assured : Minimum Rs. 1,00,000/-. Thereafter in multiples of ₹ 5,000/-
+*   **Rebate for mode of premium payment:**
+    | Mode | Rebate |
+    | :--- | :--- |
+    | Yearly | 2% of tabular premium |
+    | Half-yearly | 1% of tabular premium |
+    | Quarterly | Nil |
+    | Monthly | Nil |
+*   **Sum assured rebate:**
+    | Sum Assured | Rebate |
+    | :--- | :--- |
+    | Up to and including ₹ 50 lakhs | Nil |
+    | Above ₹ 50 lakhs | 5% of tabular premium |
+
+#### 10. Jeevan Nidhi
+(a) **Guaranteed Additions:** Guaranteed Additions @ ₹ 50/- per thousand Sum Assured for each completed year, for the first five years.
+(b) **Participation in profits:** The policy shall participate in profits of the Corporation from the 6th year onwards and shall be entitled to receive bonuses declared as per the experience of the Corporation.
+(c) **Benefits on Vesting:**
+    1.  Option to commute up to 1/3rd of the amount available on vesting which shall include the Sum Assured under the Basic Plan together with accrued Guaranteed Additions, simple Reversionary Bonuses and Terminal Bonus, if any.
+    2.  Annuity as per the option selected: Annuity on the balance amount if commutation is exercised, otherwise annuity on the full amount.
+(d) **Death Benefit on death during the deferment period of the policy:** The Sum Assured under the Basic plan along with vested Guaranteed Additions, vested Simple Reversionary Bonuses and Terminal Bonus, if any, will be paid.
+(e) **Annuity Options:** The annuitant can choose any one of the following modes of annuity which shall be made available as per the then prevailing Immediate Annuity plan of the Corporation subject to its terms and conditions. Currently the following options are available under the plan:
+    1.  Annuity for life: The annuity is paid to the life assured as long as he/she is alive.
+    2.  Annuity Guaranteed for certain Periods: The annuity is paid for a guaranteed period of 5 or 10 or 15 or 20 years as chosen by him/her irrespective of whether the annuitant is alive or not. After the chosen period, the annuity is paid to the life assured as long as he/she is alive.
+    3.  Annuity with return of purchase price on death: The annuity is paid to the life assured as long as he/she is alive. On the death of the life assured, the purchase price is refunded. The purchase price includes the Sum Assured under the Basic plan, Guaranteed Additions and any accrued bonuses.
+    4.  Increasing annuity: The annuity is paid to the life assured as long as he/she is alive. The amount of annuity increases every year at a simple rate of 3% p.a. on the previous year’s annuity.
+(f) **Guaranteed Surrender Value:** Before the vesting date, the policy can be surrendered at any time after the completion of 3 policy years, provided at least 3 full years’ premiums have been paid. For a regular premium policy, the guaranteed surrender value will be 30% of the premiums paid excluding the first year’s premium and the extra premium, if any, for Term Assurance Option and Accident Benefit Riders, if any. The cash value of any existing guaranteed additions and vested simple reversionary bonuses, if any, will be allowed in the surrender value. For a single premium policy, the guaranteed surrender value will be 90% of the Single Premium.
+(g) **Grace Period:** A grace period of 30 days will be available for payment of yearly, half-yearly or quarterly premiums and 15 days for monthly premiums.
+(h) **15-day Cooling-off period:** If the policy-holder is not satisfied with the ‘Terms and Conditions’ of the policy, he/she may return the policy to us within 15 days.
+(i) **Paid-up Value:** The policy will acquire paid-up value after at least 3 full year’s premiums have been paid.
+(j) **Revival:** The policy-holder can revive his lapsed policy by paying arrears of premium together with interest within a period of five years from the date of first unpaid premium subject to satisfactory evidence of health. The rate of interest for this purpose will be decided by the Corporation from time to time. The present rate of interest is 9% p.a.
+(k) **Options:**
+    1.  **Accidental Death and Disability Benefits:** In case of death by accident (within 180 days) an additional amount equal to the Accident Benefit Sum Assured will be payable. In case of Total and Permanent disability arising due to accident, an amount equal to accident benefit sum assured will be payable over a period of 10 years in instalments. However, the payment of accident benefits will be subject to an overall limit of ₹ 25,00,000/- under all policies of the Life Assured with the Corporation taken together. The disability due to accident includes:
+        *   (a) irrevocable loss of the entire sight of both eyes or
+        *   (b) amputation of both hands at or above wrist or
+        *   (c) amputation of both feet at or above ankle or
+        *   (d) amputation of the hand at or above wrist and amputation of the foot at or above ankle.
+        *   No benefit will be paid in case of intentional self-injury, accident whilst under the influence of intoxicating liquor/drugs, engagement in aviation or aeronautics other than as a fare-paying passenger, injuries resulting from riots, civil commotion, rebellion, war, invasion, hunting, mountaineering, steeple chasing or racing of any kind, accident resulting from committing any breach of law, accident arising from employment in the armed forces or military services of any country or organisation.
+    2.  **Term Assurance Rider:** An amount equal to the Term Assurance Sum Assured will be payable on death during the term of the policy. Premiums for this option are payable during the premium paying term. The maximum Term Assurance Sum Assured will be ₹ 25 lakhs under all policies of the Life Assured with the Corporation taken together.
+    3.  **Critical Illness Rider:** An amount equal to the Critical Illness Sum Assured will be payable in a lump sum on diagnosis of defined critical illnesses, subject to terms and conditions. The maximum cover for this rider will be ₹ 10 lakhs under all policies of the Life Assured with the Corporation taken together.
+
+**Restrictions under this Plan**
+*   **For Basic plan**
+    *   (i) Minimum age at entry: 18 years (completed)
+    *   (ii) Maximum age at entry: 65 years
+    *   (iii) Maximum age at vesting: 75 years
+    *   (iv) Policy terms: 6 to 36 years under Single Premium mode and 10 to 35 years under Regular Premium policies
+    *   (v) Modes of premium payment: Yearly, Half-yearly, Quarterly, SSS & Single
+    *   (vi) Minimum Sum Assured: ₹ 1,00,000/- and in multiples of Rs. 5,000/- thereafter, with no upper limit
+    *   (vii) Minimum Annual Premium: ₹ 3,000/-
+    *   (viii) Minimum Single Premium: ₹ 10,000/-
+*   **For Term Assurance Rider Option:**
+    *   (a) Minimum age at entry: 18 years (completed)
+    *   (b) Maximum age at entry: 50 years
+    *   (c) Maximum age at vesting: 60 years
+    *   (d) Policy terms: 6 to 36 years under Single Premium mode and 10 to 35 years under regular
+    *   (e) Minimum Sum Assured: ₹ 1,00,000/-
+    *   (f) Maximum Sum Assured: An amount equal to the Sum Assured under the Basic plan subject to a limit of ₹ 25,00,000/- taking all Term Assurance policies of a life together.
+
+#### 11. Jeevan Anand
+Table No. 149. A two-in-one policy that gives the advantage of both whole life & endowment schemes. Under this plan, the sum assured is payable on death during the selected term and risk cover continues after the selected term and policy comes to an end. If the life assured survives the selected term, then the sum assured alone is payable on death. In-built accident and disability benefit up to ₹ 5,00,000/-. Minimum Sum Assured: ₹ 1,00,000/-.
+
+#### 12. Jeevan Plus
+LIC has introduced new policies during 2005-06 like Jeevan Gold, LIC’s Jeevan Plus, LIC’s Bima Dhan etc. Jeevan Plus was introduced in 2008.
+
+### Social Security Schemes
+**Aam Aadmi Bima Yojana:** The object of this scheme is to provide insurance protection to the rural and urban poor below the poverty line or marginally above it. 50% of the premium is subsidised from Social Security Fund created by LIC and the remaining 50% is contributed by members/Nodal agency/State Government. Persons aged between 18 and 59 years can take insurance cover of ₹ 30,000 each under this scheme. In case of death or total permanent disability (loss of two limbs or eyes) due to accident, a sum of ₹ 75,000 and in case of partial permanent disability (loss of one limb or eye) due to accident, a sum of ₹ 37,500/- is payable to the nominee/legal heirs.
+
+### Jeevan Arogya
+*   A unique non-linked benefit type plan providing life and health cover up to age 80 yrs.
+*   Single policy for self (Principal Insured) and entire family including parents and parents-in-law.
+*   Health Benefit for Listed as well as unlisted surgeries.
+*   Benefit type of policy without any link to actual expenses.
+*   No exclusion of first 24 hours, if hospitalized.
+*   Attractive rebates on higher HCB Slabs.
+*   Premium paid will be eligible for tax rebate (if parents are covered).
+
+**Main Features**
+*   Eligible Age—PI and Spouse: 18 to 65; Parents and Parents-in-law: 18 to 79; Children: 3 months to 17 yrs.
+*   Term: Up to age 80 yrs for PI & Spouse; for parents, up to age 80 yrs (max cover up to 5 yrs); for children, up to age 25 yrs.
+*   Modes of premium payment: Yly, Hly, Qly and (ECS & SSS Mly)—Mode rebate for Yly & Hly.
+*   Premiums are guaranteed for 3 years with automatic renewal subject to a maximum of 3 renewals.
+
+**Unique Benefits**
+*   Hospital Cash Benefit (HCB)
+*   Major Surgical Benefit (MSB)
+*   Other Surgical Benefit (OSB)
+*   Day Care Procedure Charges Benefit
+*   Life Insurance rider (Death Benefit)
+*   ICU Benefit
+*   Premium Waiver Benefit
+*   Accident Benefit rider (AB)
+
+> Hospital Cash Benefit from ₹ 1000/- to ₹ 4000/- per day (to be opted by the policy holder in multiples of ₹ 1000/-). Double the Benefit for ICU. Maximum 720 days for each member including 360 days ICU benefit, throughout the policy term up to 80 years of age; for children up to 25 years of age. Automatic increase in HCB of 5% of initial HCB every year up to 50% of the initial HCB.
+
+> Major surgical benefit for 140 Listed Surgical Procedures. MSB is equal to 100 times of HCB. Automatic increase in MSB by 5% of initial MSB every year up to 50% of the initial MSB. Maximum 3 times of MSB throughout policy term (1 MSB per annum) upto 80 years of age for other than children—for children up to 25 years of age.
+
+> Day Care Procedure Benefit for 140 day care procedures. 50% of the initial MSB. 3 times in a year and 24 times in a policy term.
+
+> Other Surgical Benefit—Cash benefit-45 days in a year.
+
+> Quick Cash Facility—The claim amount will be paid as an advance up to 75% of the admissible amount within 7 days of receipt of documents for all surgeries.
+
+> Ambulance Charges—for hospitalization for more than 36 hours.
+
+> In case the life assured is covered under the Additional Life Insurance rider (Death Benefit) an additional sum equal to the HCB Slab opted for is payable on death.
+
+> Accident Benefit rider—Accident Death Benefit equal to sum of HCB opted for is payable on death by accident on payment of additional premium.
+
+> No Claim Benefit-If there is no claim in a policy year, 5% of the HCB for that year (i.e., 5% of 365 x HCB) will be added to the policy account and will be payable on maturity.
+
+**Sample Premium Chart (Yearly)**
+
+| HCB | PI | Spouse | Son | Daughter | Mother | Father |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1000 | 2426 | 1727 | 735 | 426 | 1727 | 2426 |
+| 2000 | 4852 | 3454 | 1470 | 852 | 3454 | 4852 |
+| 3000 | 7278 | 5181 | 2205 | 1278 | 5181 | 7278 |
+
+### Jeevan Ankur
+This plan is specially designed to meet the needs of children. A child is totally dependent on his parents during his growing years. The Jeevan Ankur Plan is designed to meet the needs that arise during that period. Under Jeevan Ankur Plan, Parent is the Life Assured and Child is the Beneficiary. It is available for parents aged between 18 yrs to 50 yrs having child upto 17 yrs (completed) including newborns. Instead of parent, the premium can be paid by the grandparent of the child. So, the policy becomes a grand gift from a grandparent to his/her grandchild.
+
+| Particulars | Minimum | Maximum |
+| :--- | :--- | :--- |
+| Entry Age-Life Assured | 18 yrs (completed) | 50 yrs (NBD) |
+| Entry Age-Child | 0 yr | 17 yrs (completed) |
+| Term | 18 minus age of Child (subject to min 8 yrs) | 25 minus age of child |
+| Sum Assured | ₹ 1 lac | No limit |
+
+The plan includes Single Premium, other available modes of payment of premium are Yearly, Half-yearly, Quarterly and Monthly (ECS and SSS). The policy guarantees the payment of a certain amount to the child by paying lumpsum amount in case of death of the Life Assured. In addition, it then starts taking care of upbringing / career expenses / other needs of the child by paying 10% of the Sum Assured every year till the child attains 25 years of age. After that, the balance Sum Assured is payable along with Loyalty Addition (if any). In effect, this plan guarantees the payment of Sum Assured to the child at a time (maturity date) which is planned in advance today and irrespective of the fact whether parent is alive or not.
+
+Jeevan Ankur plan has provision for three riders to customize the policy, viz:
+1.  Accident Benefit Rider
+2.  Critical Illness Rider
+3.  Premium Waiver Benefit under Critical Illness Rider
+
+**Jeevan Ankur as a gift to the child**
+**Sample illustration:**
+Age of Life Assured: 35 yrs
+Age of child: 0 yr (new born)
+Term: 25 yrs
+Mode of payment: Single Premium
+
+| Gift amount | Basic Sum Assured | Exact premium* | Risk Cover | Income Benefit | Maturity Benefit |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| ₹ 25 Lakhs | ₹ 24,50,000 | ₹ 12,20,000 | 1. Basic SA: ₹ 24,50,000 | ₹ 2,45,000 per year | ₹ 24,50,000 + LA** |
+| * includes Service tax (at current rate) |
+| ** LA = Loyalty Additions: based on Corporation’s Experience |
+
+**Death Benefit**
+1.  Basic Sum Assured: paid immediately after death.
+2.  Income Benefit: An amount equal to 10% of Basic Sum Assured payable on each policy anniversary coinciding with or next following the date of death till the end of policy term.
+
+#### LIC's New Endowment Plan
+
+LIC’s New Endowment Plan is a participating non-linked plan which offers an attractive combination of protection and saving features. This unique combination provides financial support for the family of the deceased policyholder any time before maturity and a lump sum amount at the time of maturity for the surviving policyholders. This plan also takes care of liquidity needs through its loan facility.
+
+**1. BENEFITS:**
+
+- **Death Benefit:**
+    In case of death during the policy term provided all due premiums have been paid, Death benefit is defined as sum of "Sum Assured on Death" and vested Simple Reversionary Bonuses and Final Additional bonus, if any, shall be payable. Where, "Sum Assured on Death" is defined as higher of Basic Sum Assured or 10 times of annualised premium. This death benefit shall not be less than 105% of all the premiums paid as on date of death. (The premiums mentioned above exclude taxes, extra premium and rider premiums, if any.)
+
+- **Maturity Benefit:**
+    On survival to the end of the policy term, provided all due premiums have been paid, Basic Sum Assured, along with vested simple reversionary bonuses and Final Additional bonus, if any, shall be payable in lump sum.
+
+- **Participation in Profits:**
+    The policy shall participate in profits of the Corporation and shall be entitled to receive Simple Reversionary Bonuses declared as per the experience of the Corporation, provided the policy is in full force. Final (Additional) Bonus may also be declared under the policy in the year when the policy results into a claim either by death or maturity.
+
+**2. ELIGIBILITY CONDITIONS AND OTHER RESTRICTIONS:**
+
+**For Basic plan (The Basic Sum Assured)**
+1.  **Minimum Age at entry:** 8 years (completed)
+2.  **Maximum Age at entry:** 55 years (nearer birthday)
+3.  **Policy Term:** 12 to 35 years
+4.  **Premium Payment Term:** Same as Policy Term
+5.  **Premium Modes:** Premiums can be paid regularly at yearly, half-yearly, quarterly or monthly mode (through ECS or through salary deductions) over the premium paying term. However, a grace period of 30 days will be allowed for payment of yearly or half-yearly or quarterly premiums and 15 days for monthly premiums.
+6.  **Minimum Sum Assured:** ₹ 1,00,000/-
+7.  **Maximum Sum Assured:** No limit
+
+**3. SAMPLE PREMIUM RATES:**
+Following are some of the sample tabular premium rates (exclusive of service tax) per ₹ 1000/- Basic Sum Assured:
+
+| AGE/TERM | 15    | 25    | 35    |
+|---|---|---|---|
+| 20       | 71.20 | 40.10 | 28.10 |
+| 30       | 71.50 | 40.75 | 29.40 |
+| 40       | 72.85 | 43.25 | 33.15 |
+| 50       | 77.10 | 49.40 |       |
+
+**4. MODE AND HIGH S.A. REBATES:**
+
+**Mode Rebate:**
+- Yearly mode – 2% of Tabular Premium
+- Half-yearly mode – 1% of Tabular premium
+- Quarterly & Salary deduction – NIL
+
+**High Sum Assured Rebate:**
+| Basic Sum Assured (B.S.A) | Rebate (per ₹1000 B.S.A.) |
+|---|---|
+| 1,00,000 to 1,95,000 | Nil |
+| 2,00,000 to 4,95,000 | ₹ 2.00 |
+| 5,00,000 and above | ₹ 3.00 |
+#### LIC's New Money Back Plan (20 Years)
+
+LIC’s New Money Back Plan is a participating non-linked plan which offers an attractive combination of protection against death throughout the term of the plan along with the periodic payment of survival benefits at specified durations during the term. This unique combination provides financial support for the family of the deceased policyholder any time before maturity and a lump sum amount at the time of maturity for the surviving policyholders. This plan also takes care of liquidity needs through its loan facility.
+
+**1. BENEFITS:**
+
+- **Death benefit:**
+    On death during the policy term provided the policy is in full force, death benefit is defined as sum of "Sum Assured on Death" and vested Simple Reversionary Bonuses and Final Additional Bonus, if any, shall be payable. "Sum Assured on Death" is defined as higher of 125% of Basic Sum Assured or 10 times of annualised premium. This death benefit shall not be less than 105% of all the premiums paid as on date of death. The premiums mentioned above exclude service tax, extra premium and rider premiums, if any.
+- **Survival Benefits:** In case of the Life Assured surviving to the end of the specified durations, a percentage of the Basic Sum Assured is payable. For a 20-year policy, 20% of the Basic Sum Assured is payable at the end of the 5th, 10th & 15th policy year.
+- **Maturity Benefit:** In case of the Life Assured surviving the stipulated date of maturity, 40% of the Basic Sum Assured along with vested Simple Reversionary Bonuses and Final Additional Bonus, if any, shall be payable.
+- **Participation in Profits:** The policy shall participate in profits of the Corporation and shall be entitled to receive Simple Reversionary Bonuses as per the experience of the Corporation, provided the policy is in full force. Final Additional Bonus may also be declared under the policy in the year when the policy results into a claim either by death or maturity, provided the policy has run for certain minimum term.
+
+**2. ELIGIBILITY CONDITIONS AND OTHER RESTRICTIONS:**
+
+**For Basic plan**
+- (a) Minimum Basic Sum Assured: ₹ 1,00,000
+- (b) Maximum Basic Sum Assured: No Limit (The Basic Sum Assured shall be in multiples of ₹ 5,000/-)
+- (c) Minimum Age at entry: 13 years (completed)
+- (d) Maximum Age at entry: 50 years (nearest birthday)
+- (e) Maximum Maturity Age: 70 years (nearest birthday)
+- (f) Policy Term: 20 years
+- (g) Premium Paying Term (PPT): 15 years
+
+**3. PAYMENT OF PREMIUMS:**
+Premiums can be paid regularly at yearly, half-yearly, quarterly or monthly mode (through ECS only) or through salary deductions over the term of the policy. However, a grace period of one month but not less than 30 days will be allowed for payment of yearly or half-yearly or quarterly premiums and 15 days for monthly mode of premium payment.
+
+**4. SAMPLE PREMIUM RATES:**
+Following are some of the sample tabular annual premium rates (exclusive of service tax) per ₹ 1,000/- Basic Sum Assured:
+
+| Age (in years) | Premium (approx.) |
+| :--- | :--- |
+| 20 | ... |
+| 30 | ... |
+| 40 | ... |
+
+**5. MODE AND HIGH S.A. REBATES:**
+
+- **Mode Rebate:**
+    - Yearly mode — 2% of Tabular Premium
+    - Half-yearly mode — 1% of Tabular premium
+    - Quarterly, Monthly (ECS) & Salary deduction — NIL
+- **High Sum Assured Rebate:**
+    | Basic Sum Assured (B.S.A) | Rebate (%) |
+    | :--- | :--- |
+    | ₹ 1,00,000 to ₹ 1,95,000 | Nil |
+    | ₹ 2,00,000 to ₹ 4,95,000 | 2.00% of B.S.A. |
+    | ₹ 5,00,000 to ₹ 9,95,000 | 2.50% of B.S.A. |
+    | ₹ 10,00,000 and above | 3.00% of B.S.A. |
+
+---
+
+#### LIC's New Jeevan Anand
+
+LIC’s New Jeevan Anand Plan is a participating non-linked plan which offers a combination of protection and savings. It provides financial support for the family in case of unfortunate death of the policyholder any time throughout the lifetime of the policyholder and a lump sum amount at the time of maturity for the surviving policyholder. This plan also takes care of liquidity needs through its loan facility.
+
+**1. BENEFITS:**
+
+- **Death benefit:**
+    - **On Death during the policy term:** Provided all due premiums have been paid, death benefit is defined as sum of "Sum Assured on Death" and vested Simple Reversionary Bonuses and Final Additional Bonus, if any, shall be payable. "Sum Assured on Death" is defined as higher of 125% of Basic Sum Assured or 10 times of annualised premium. This death benefit shall not be less than 105% of all the premiums paid as on date of death. The premiums mentioned above exclude service tax, extra premium and rider premiums, if any.
+    - **On death of policyholder at any time after policy term:** Basic Sum Assured shall be payable.
+- **Maturity Benefit:** On survival to the end of the policy term, Basic Sum Assured, along with vested Simple Reversionary Bonuses and Final Additional Bonus, if any, shall be payable in lump sum provided all due premiums have been paid.
+- **Participation in Profits:** The policy shall participate in profits of the Corporation and shall be entitled to receive Simple Reversionary Bonuses as per the experience of the Corporation, provided the policy is in full force. Final Additional Bonus may also be declared under the plan in the year when the policy results into a death claim during the policy term or on maturity, provided the policy is in full force and has run for certain minimum term.
+
+**2. ELIGIBILITY CONDITIONS AND OTHER RESTRICTIONS:**
+
+**For Basic plan**
+- (a) Minimum Basic Sum Assured: ₹ 1,00,000
+- (b) Maximum Basic Sum Assured: No Limit (The Basic Sum Assured shall be in multiples of ₹ 5,000/-)
+- (c) Minimum Age at entry: 18 years (completed)
+- (d) Maximum Age at entry: 50 years (nearest birthday)
+- (e) Maximum Maturity Age: 75 years (nearest birthday)
+- (f) Minimum Policy Term: 15 years
+- (g) Maximum Policy Term: 35 years
+
+**3. PAYMENT OF PREMIUMS:**
+Premiums can be paid regularly at yearly, half-yearly, quarterly or monthly mode (through ECS only) or through salary deductions over the term of the policy. However, a grace period of one month but not less than 30 days will be allowed for payment of yearly or half-yearly or quarterly premiums and 15 days for monthly premiums.
+
+**4. SAMPLE PREMIUM RATES:**
+Following are some of the sample tabular annual premium rates (exclusive of service tax) per ₹ 1,000/- Basic Sum Assured:
+
+| Age (in years) | Premium (approx.) |
+| :--- | :--- |
+| ... | ... |
+
+**5. MODE AND HIGH S.A. REBATES:**
+
+- **Mode Rebate:**
+    - Yearly mode — 2% of Tabular Premium
+    - Half-yearly mode — 1% of Tabular premium
+    - Quarterly, Monthly (ECS) & Salary deduction — NIL
+- **High Sum Assured Rebate:**
+    | Basic Sum Assured (B.S.A) | Rebate (%) |
+    | :--- | :--- |
+    | ₹ 1,00,000 to ₹ 1,95,000 | Nil |
+    | ₹ 2,00,000 to ₹ 4,95,000 | 2.00% of B.S.A. |
+    | ₹ 5,00,000 to ₹ 9,95,000 | 2.50% of B.S.A. |
+    | ₹ 10,00,000 and above | 3.00% of B.S.A. |
+
+---
+
+#### LIC's Single Premium Endowment Plan
+
+LIC’s Single Premium Endowment Plan is a participating non-linked savings-cum-protection plan, where the premium is paid in a lump sum at the outset of the policy. This combination provides financial protection against death during the policy term with the provision of payment of a lump sum amount at the end of the selected policy term in case of his/her survival. This plan also takes care of liquidity needs through its loan facility.
+
+**1. BENEFITS:**
+
+- **Death Benefit:**
+    On death during the policy term before the date of commencement of risk, the return of single premium is paid. On death after the date of commencement of risk, the Sum Assured is payable.
+- **Maturity Benefit:** On survival to the end of the policy term, the Sum Assured is payable.
+- **Participation in Profits:** The policy shall participate in profits of the Corporation and shall be entitled to receive bonuses as per the experience of the Corporation, on such terms and conditions as may be declared by the Corporation from time to time. Final (Additional) Bonus may also be declared under the policy in the year when the policy results into a claim either by death or maturity.
+
+**2. ELIGIBILITY CONDITIONS AND OTHER RESTRICTIONS:**
+
+- (1) Minimum entry age: 90 days (completed)
+- (2) Maximum entry age: 65 years (nearest birthday)
+- (3) Minimum policy term: 10 years
+- (4) Maximum policy term: 25 years
+- (5) Minimum age at maturity: 18 years (completed)
+- (6) Minimum Sum Assured: ₹ 50,000
+- (7) Maximum Sum assured: No limit (Sum Assured will be in multiples of ₹ 5,000/- only)
+- (8) Premium Payment Mode: Single Premium only
+- (9) **Date of Commencement of Risk:** If the age of Life Assured at entry is less than 8 years, risk under the plan will commence from the date of commencement or from the policy anniversary coinciding with or following the attainment of 8 years of age, whichever is earlier. For those aged 8 years or more, risk will commence immediately.
+
+**3. REBATE FOR HIGH SUM ASSURED:**
+| Sum Assured (S.A) | Rebate |
+| :--- | :--- |
+| ₹ 50,000 to ₹ 95,000 | Nil |
+| ₹ 1,00,000 to ₹ 1,95,000 | 1% of S.A. |
+| ₹ 2,00,000 to ₹ 2,95,000 | 2% of S.A. |
+| ₹ 3,00,000 and above | 3% of S.A. |
+
+---
+
+#### LIC’s Jeevan Aastha (Plan No. 512)
+
+This is a participating non-linked plan which provides a combination of protection and savings. It provides financial protection against death during the policy term with the payment of survival benefits at specified durations during the policy term. In case of survival to maturity, the single premium shall be returned along with Loyalty Addition, if any. This plan also takes care of liquidity needs through its loan facility.
+
+**1. BENEFITS:**
+
+- **Death benefit:**
+    - On death during the first five policy years: Sum Assured along with Loyalty Addition, if any, is payable.
+    - On death after completion of five policy years: Sum Assured along with Loyalty Addition, if any, is payable.
+- **Survival Benefits:** Payable as a percentage of the Sum Assured at the end of specified policy years.
+    - For policy term 9 years: 15% of the Sum Assured at the end of each of 3rd, 6th & 9th policy year.
+    - For policy term 12 years: 15% of the Sum Assured at the end of each of 3rd, 6th, 9th & 12th policy year.
+    - For policy term 15 years: 15% of the Sum Assured at the end of each of 5th, 6th, 9th & 15th policy year.
+- **Maturity Benefit:** Payment of Single Premium (excluding taxes and extra premium, if any) along with Loyalty Addition, if any, in case of Life Assured surviving to the end of the policy term.
+- **Loyalty Addition:** Depending upon the Corporation's experience, the policies shall participate in the profits and shall be eligible for Loyalty Addition. The Loyalty Addition, if any, is payable on death after completion of five policy years and on policyholder surviving to maturity, at such rate as may be declared by the Corporation.
+
+**2. ELIGIBILITY CONDITIONS AND OTHER RESTRICTIONS:**
+
+- (a) Minimum entry age: 15 years (completed)
+- (b) Maximum entry age:
+    - 60 years (nearest birthday) for term 9 years
+    - 55 years (nearest birthday) for term 12 years
+    - 50 years (nearest birthday) for term 15 years
+- (c) Maximum maturity age: 75 years (nearest birthday)
+- (d) Policy Term: 9, 12 or 15 years
+- (e) Minimum Sum Assured:
+    - ₹ 35,000 for term 9 years
+    - ₹ 50,000 for term 12 years
+    - ₹ 70,000 for term 15 years
+- (f) Maximum Sum assured: No limit (Sum Assured will be in multiples of ₹ 5,000/-)
+- (g) Premium payment mode: Single Premium only
+
+**3. SAMPLE PREMIUM RATES:**
+The sample Single Premium rates (exclusive of service tax) per ₹ 1,000 Sum Assured are as under:
+
+| Age (Nearest Birthday) | Term 9 years | Term 12 years | Term 15 years |
+| :--- | :--- | :--- | :--- |
+| ... | ... | ... | ... |
+
+**4. REBATE FOR HIGH SUM ASSURED (As Percentage of Tabular Premium):**
+
+| **Term — 9 years** | **Rebate (%)** |
+| :--- | :--- |
+| Less than ₹ 75,000 | Nil |
+| ₹ 75,000 and less than ₹ 1,50,000 | 6% |
+| ₹ 1,50,000 and above | 8% |
+
+| **Term — 12 years** | **Rebate (%)** |
+| :--- | :--- |
+| Less than ₹ 1,00,000 | Nil |
+| ₹ 1,00,000 and less than ₹ 2,00,000 | 4% |
+| ₹ 2,00,000 and above | 5% |
+
+| **Term — 15 years** | **Rebate (%)** |
+| :--- | :--- |
+| Less than ₹ 1,50,000 | Nil |
+| ₹ 1,50,000 and less than ₹ 3,00,000 | 3% |
+| ₹ 3,00,000 and above | 5% |
+
+---
+
+#### LIC's New Bima Bachat (UIN: 512N284V01)
+
+This is a participating non-linked plan which offers a combination of protection and savings. It provides financial support for the family in case of unfortunate death of the policyholder any time before maturity and a lump sum amount at the time of maturity for the surviving policyholder. This plan also takes care of liquidity needs through its loan facility.
+
+**1. BENEFITS:**
+
+- **Death benefit:**
+    In case of death during the policy term provided all due premiums have been paid, "Sum Assured on Death" will be payable, which is the highest of:
+    - (a) Basic Sum Assured
+    - (b) 10 times of annualised premium
+    - (c) 105% of all the premiums paid.
+    In addition to the above, Loyalty Addition, if any, shall also be payable if death occurs after completion of 5th policy year. The premiums mentioned above exclude service tax, extra premium and Accident Benefit rider premiums, if any.
+- **Maturity Benefit:** Basic Sum Assured along with Loyalty Addition, if any, shall be payable in lump sum on survival to the end of the policy term provided all due premiums have been paid.
+- **Participation in Profits:** Provided the policy is in full force, then depending upon the Corporation's experience, the policies under this plan will be eligible for Loyalty Addition. Loyalty Addition, if any, is payable on death after completion of 5th policy year or on Policyholder surviving to the maturity, on such terms as may be declared by the Corporation.
+
+**2. ADDITIONAL BENEFIT:**
+
+- **LIC's Accident Benefit Rider:** Accident Benefit Rider is available as an optional benefit by payment of additional premium. On accidental death, the Accident Benefit Sum Assured is payable as a lump sum along with the benefit under the basic plan.
+
+**3. ELIGIBILITY CONDITIONS AND OTHER RESTRICTIONS:**
+
+(This plan is only available for standard healthy lives without undergoing any medical examination).
+
+- (a) Minimum Basic Sum Assured per life*: ₹ 75,000
+- (b) Maximum Basic Sum Assured per life*: ₹ 2,00,000 (The Basic Sum Assured shall be in multiples of ₹ 5,000/-). \*The total Basic Sum Assured under all policies issued to an individual under this plan shall not exceed ₹ 2 lakhs.
+- (c) Minimum Age at entry: 8 years (completed)
+- (d) Maximum Age at entry: 55 years (nearest birthday)
+- (e) Minimum Policy Term: 10 years
+- (f) Maximum Policy Term: 20 years
+- (g) Maximum Age at Maturity: 70 years (nearest birthday)
+
+- **For LIC’s Accident Benefit Rider**
+    - (a) Minimum Accident Benefit Sum Assured: ₹ 75,000
+    - (b) Maximum Accident Benefit Sum Assured: An amount equal to the Basic Sum Assured under the Basic Plan, subject to the maximum limit of accident benefit taken with LIC, taking the existing policies of the Life Assured with inbuilt accident benefit under individual policies and accident benefit under the new proposal into consideration.
+    - (c) Minimum Entry Age: 18 years (completed)
+    - (d) Maximum Entry Age: The age corresponding to the maximum cover ceasing age under the Basic Plan. This cover can be opted for at any policy anniversary during the policy term.
+    - (e) Maximum Cover Ceasing Age: Same as under the Basic Plan.
+
+**4. PAYMENT OF PREMIUMS:**
+Premiums can be paid regularly at yearly, half-yearly, quarterly or monthly mode (through ECS only) or through salary deductions over the term of policy. However, a grace period of one month but not less than 30 days will be allowed for payment of yearly or half-yearly or quarterly premiums and 15 days for monthly premiums.
+
+**5. SAMPLE PREMIUM RATES:**
+Following are some of the sample tabular annual premium rates (exclusive of service tax) per ₹ 1,000/- Basic Sum Assured:
+
+| Age (in years) | Premium (approx.) |
+| :--- | :--- |
+| ... | ... |
+
+**6. MODE AND HIGH S.A. REBATES:**
+
+- **Mode Rebate:**
+    - Yearly mode — 2% of Tabular Premium
+    - Half-yearly mode — 1% of Tabular premium
+    - Quarterly, Monthly (ECS) & Salary deduction — NIL
+- **High Basic Sum Assured Rebate:**
+    | Basic Sum Assured | Rebate (%) |
+    | :--- | :--- |
+    | ₹ 75,000 to ₹ 1,45,000 | Nil |
+    | ₹ 1,50,000 and above | 1.50% of S.A. |
+
+---
+
+### Varishtha Pension Bima Yojana (UIN: 512N291V01)
+
+**1. INTRODUCTION:**
+The Government of India in the Union Budget 2014-2015, announced the revival of Varishtha Pension Bima Yojana. Excerpts from the budget speech by the Honourable Finance Minister are, "NDA Government during its last term in office had introduced the Varishtha Pension Bima Yojana (VPBY) as a pension scheme for senior citizens. Under the scheme a total number of 3.16 lakh annuitants are being benefited and the corpus is to the tune of ₹ 6,095 crores. We propose to revive the scheme for a limited period from 15th August 2014 to 14th August 2015 for the benefit of citizens aged 60 years and above."
+
+LIC of India has been given the sole privilege to operate this scheme.
+
+**2. BENEFITS:**
+
+- (a) **Pension Payment:** During the lifetime of the pensioner, pension in the form of immediate annuity as per mode chosen by the pensioner shall be paid.
+- (b) **Death Benefit:** On death of the Pensioner, the Purchase Price shall be paid to the nominee/legal heir.
+
+**3. ELIGIBILITY CONDITIONS AND OTHER RESTRICTIONS:**
+
+- (a) Minimum Entry Age: 60 years (completed)
+- (b) Maximum Entry Age: No limit
+- (c) Minimum Pension: ₹ 6,000 per year, ₹ 500/- per month
+- (d) Maximum Pension: ₹ 5,000/- per month, ₹ 15,000/- per quarter, ₹ 30,000/- per half-year, ₹ 60,000/- per year.
+    - Ceiling of maximum pension is for a family as a whole i.e., the total amount of pension under all the policies issued to a family under this plan shall not exceed the maximum pension limit. The family for this purpose will comprise of pensioner, his/her spouse and dependants.
+- (e) **Mode of Payment of Purchase Price:** The plan can be purchased by payment of a lump sum Purchase Price. The pensioner has an option to choose either the amount of pension or the Purchase Price.
+
+**4. MODE OF PENSION:**
+The modes of pension available are yearly, half-yearly, quarterly or monthly. The first pension instalment shall be paid after 1 year, 6 months, 3 months or 1 month from the date of purchase depending on the mode of pension payment i.e., yearly, half-yearly, quarterly or monthly respectively. The subsequent pension payments shall be through ECS/NEFT.
+
+**5. PENSION RATES PER ₹ 1,000/- PURCHASE PRICE:**
+The indicative rates for ₹ 1,000/- Purchase Price for different modes of pension payments are as below:
+
+| Mode | Rate (per ₹ 1,000) |
+| :--- | :--- |
+| Yearly | ₹ 93.8069 p.a. |
+| Half-yearly | ₹ 91.7045 p.a. |
+| Quarterly | ₹ 90.6767 p.a. |
+| Monthly | ₹ 90.0000 p.a. |
+
+The pension instalment shall be rounded off to the nearest rupee. These rates are not age specific.
+
+---
+
+#### LIC's Jeevan Shagun (UIN: 512N290V01)
+
+LIC's Jeevan Shagun is a participating, non-linked, savings-cum-protection single premium plan wherein the risk cover is a multiple of the single premium. The proposer will have an option to choose the Maturity Sum Assured. The single premium payable (exclusive of service tax) shall depend on the chosen amount of Maturity Sum Assured and age of the life assured. A percentage of Maturity Sum Assured shall be payable on surviving to the end of the specified durations. This plan also takes care of liquidity needs through its loan facility. The plan will be open for sale for a maximum period of 90 days from the date of launch.
+
+**1. BENEFITS:**
+
+- (a) **Death Benefit:**
+    - On death during first five policy years: Basic Sum Assured i.e., 10 times the tabular Single Premium shall be payable.
+    - On death after completion of five policy years: Basic Sum Assured i.e., 10 times the tabular single premium along with Loyalty Addition, if any, shall be payable.
+- (b) **Survival Benefit:** On Life Assured surviving to the end of the specified durations, the following Survival benefits are payable:
+    - At the end of 10th policy year: 15% of the Maturity Sum Assured.
+    - At the end of 11th policy year: 20% of the Maturity Sum Assured.
+- (c) **Maturity Benefit:** On survival to maturity, 65% of the Maturity Sum Assured along with Loyalty Addition, if any, shall be payable.
+- (d) **Loyalty Addition:** Depending upon the Corporation's experience, the policies shall be eligible for Loyalty Addition payable on death after completion of five policy years and on survival to maturity, on such terms as may be declared by the Corporation.
+
+**2. ELIGIBILITY CONDITIONS AND OTHER RESTRICTIONS:**
+
+- (a) Minimum Entry Age: 8 years (completed)
+- (b) Maximum Entry Age: 45 years (nearest birthday)
+- (c) Basic Sum Assured (Death Cover): 10 times of tabular Single Premium paid.
+- (d) Minimum Maturity Sum Assured: ₹ 60,000/-
+- (e) Maximum Maturity Sum Assured: No Limit (Maturity Sum Assured shall be available in multiples of ₹ 5,000/-).
+- (f) Policy Term: 12 years
+- (g) Premium payment mode: Single premium only
+
+**3. SAMPLE PREMIUM RATES:**
+Specimen tabular Single Premium rates for some of the ages per ₹ 1,000/- Maturity Sum Assured are as under:
+
+| Age (Nearest Birthday) | Premium Rate (₹) |
+| :--- | :--- |
+| ... | ... |
+| ... | ... |
+
+**Note:** Tabular premiums do not include Maturity Sum Assured rebate.
+
+| Maturity Sum Assured | Rebate (%) |
+| :--- | :--- |
+| ₹ 4,00,000 and above | 20% |
+
+---
+
+### Review Questions
+
+1.  What are the various kinds of life insurance policies?
+2.  "Multipurpose policy is fulfilling almost all types of human needs." Comment.
+3.  These days Children’s Deferred Endowment Policies are gaining ground." Discuss in detail.
+4.  Describe the different types of endowment and term policies.
+5.  "Term insurance is insurance against dying too soon and endowment insurance is insurance against living too long." Explain.
+6.  Explain the distinctive features of (a) Double endowment policies, (b) Anticipated Policies.
+7.  Write about the salient features of Jeevan Chhaya.
+8.  Discuss the terms and conditions of "Jeevan Pramukh". What is LIC’s Jeevan Nidhi? Explain its advantages.
