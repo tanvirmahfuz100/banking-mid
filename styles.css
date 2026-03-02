@@ -1255,10 +1255,13 @@ body {
 }
 
 /* ---------- Responsive ---------- */
+
+/* Tablet (900px and below) */
 @media (max-width: 900px) {
     #sidebar {
         transform: translateX(-100%);
         width: 280px;
+        z-index: 95;
     }
 
     #sidebar.open {
@@ -1274,11 +1277,11 @@ body {
     }
 
     #content-area {
-        padding: 24px 20px 60px;
+        padding: 24px 20px 80px;
     }
 
     #search-container {
-        width: 180px;
+        width: 200px;
     }
 
     .subtitle {
@@ -1288,31 +1291,261 @@ body {
     #bookmarks-panel {
         width: 100%;
     }
+
+    /* Better touch targets for tablets */
+    .icon-btn {
+        width: 40px;
+        height: 40px;
+    }
+
+    .chapter-btn {
+        padding: 10px 12px;
+    }
+
+    .toc-link {
+        padding: 6px 10px;
+    }
+
+    /* Tables scroll horizontally */
+    #article-content table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+    }
 }
 
+/* Mobile (600px and below) */
 @media (max-width: 600px) {
+
+    /* Top bar compact */
+    #top-bar {
+        height: 50px;
+    }
+
+    .top-bar-inner {
+        padding: 0 10px;
+        gap: 6px;
+    }
+
+    #site-title {
+        font-size: .88rem;
+    }
+
+    #site-title .accent {
+        display: inline;
+    }
+
+    /* Search bar */
     #search-container {
-        width: 140px;
+        width: 110px;
+        height: 32px;
+        border-radius: 8px;
+        padding: 0 8px;
+    }
+
+    #search-input {
+        font-size: .8rem;
     }
 
     .search-shortcut {
         display: none;
     }
 
-    #site-title {
-        font-size: .92rem;
+    .search-icon {
+        width: 15px;
+        height: 15px;
+    }
+
+    /* Search results full width */
+    #search-results {
+        position: fixed;
+        top: 50px;
+        left: 8px;
+        right: 8px;
+        width: auto;
+        max-height: 70vh;
+        border-radius: 12px;
+    }
+
+    /* Icon buttons */
+    .icon-btn {
+        width: 34px;
+        height: 34px;
+    }
+
+    .top-actions {
+        gap: 2px;
+    }
+
+    /* Sidebar adjustments */
+    #sidebar {
+        width: 85vw;
+        max-width: 320px;
+        top: 50px;
+    }
+
+    /* Main content */
+    #main-content {
+        margin-top: 50px;
+    }
+
+    #reading-progress {
+        top: 50px;
     }
 
     #content-area {
-        padding: 20px 16px 60px;
+        padding: 16px 14px 80px;
     }
 
+    /* Typography scales down */
     #article-content h1 {
-        font-size: 1.4rem;
+        font-size: 1.3rem;
+        padding-bottom: 12px;
+        margin-bottom: 18px;
     }
 
     #article-content h2 {
+        font-size: 1.1rem;
+        margin: 28px 0 12px;
+    }
+
+    #article-content h3 {
+        font-size: 1rem;
+        margin: 22px 0 8px;
+    }
+
+    #article-content p,
+    #article-content ul,
+    #article-content ol {
+        font-size: .88rem;
+    }
+
+    #article-content li {
+        margin-bottom: 4px;
+    }
+
+    /* Tables on mobile */
+    #article-content table {
+        display: block;
+        overflow-x: auto;
+        white-space: normal;
+        font-size: .78rem;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    #article-content th,
+    #article-content td {
+        padding: 8px 10px;
+        min-width: 100px;
+    }
+
+    /* TOC Cards compact */
+    .toc-card-link {
+        padding: 10px 12px;
+        gap: 10px;
+        font-size: .85rem;
+    }
+
+    .toc-card-num {
+        min-width: 24px;
+        height: 24px;
+        font-size: .7rem;
+    }
+
+    .toc-card-arrow {
+        display: none;
+    }
+
+    /* Bookmarks panel full screen */
+    #bookmarks-panel {
+        width: 100%;
+    }
+
+    /* Context menu */
+    #context-menu {
+        min-width: 160px;
+    }
+
+    .ctx-btn {
+        padding: 10px 12px;
+        font-size: .84rem;
+    }
+
+    /* Toast */
+    #toast {
+        bottom: 16px;
+        font-size: .78rem;
+        padding: 8px 16px;
+        max-width: calc(100vw - 32px);
+    }
+
+    /* Welcome screen */
+    #welcome-screen {
+        padding: 60px 16px;
+    }
+
+    #welcome-screen h2 {
+        font-size: 1.2rem;
+    }
+
+    #welcome-screen p {
+        font-size: .88rem;
+    }
+
+    .welcome-icon svg {
+        width: 48px;
+        height: 48px;
+    }
+
+    /* Covered topics */
+    .covered-topics-trigger {
+        font-size: .78rem;
+        padding: 8px 10px;
+    }
+
+    #covered-topics-content {
+        font-size: .75rem;
+        padding: 8px 12px;
+    }
+
+    /* Section header bookmark buttons always visible on mobile (no hover) */
+    .section-header .bookmark-section-btn {
+        opacity: .6;
+    }
+}
+
+/* Very small phones (380px and below) */
+@media (max-width: 380px) {
+    #site-title {
+        font-size: .78rem;
+    }
+
+    #search-container {
+        width: 90px;
+    }
+
+    #content-area {
+        padding: 12px 10px 60px;
+    }
+
+    #article-content h1 {
         font-size: 1.15rem;
+    }
+
+    #article-content h2 {
+        font-size: 1rem;
+    }
+
+    #article-content p,
+    #article-content ul,
+    #article-content ol {
+        font-size: .84rem;
+    }
+
+    .toc-card-link {
+        padding: 8px 10px;
+        font-size: .82rem;
     }
 }
 
@@ -1331,7 +1564,8 @@ body {
     #search-container,
     #sidebar-toggle,
     #bookmarks-panel,
-    .bookmark-section-btn {
+    .bookmark-section-btn,
+    .toc-card-arrow {
         display: none !important;
     }
 
@@ -1344,18 +1578,15 @@ body {
         background: #fff;
         color: #000;
     }
-}
 
-/* PDF watermark class */
-.pdf-watermark {
-    position: fixed;
-    bottom: 10px;
-    right: 10px;
-    font-size: 11px;
-    color: rgba(100, 100, 100, .45);
-    font-family: 'Inter', sans-serif;
-    font-weight: 600;
-    letter-spacing: .02em;
-    z-index: 9999;
-    pointer-events: none;
+    #article-content h1,
+    #article-content h2,
+    #article-content h3 {
+        color: #000;
+    }
+
+    #article-content p,
+    #article-content li {
+        color: #333;
+    }
 }

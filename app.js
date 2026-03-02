@@ -511,40 +511,100 @@
             return;
         }
 
-        showToast('Generating PDF…');
+        // Inject print-specific styles that force readable black-on-white
+        const printStyle = document.createElement('style');
+        printStyle.id = 'pdf-print-style';
+        printStyle.textContent = `
+            @media print {
+                @page {
+                    margin: 12mm;
+                    size: A4;
+                }
+                /* Hide everything except content */
+                body * { visibility: hidden; }
+                #article-content, #article-content * { visibility: visible; }
 
-        const clone = articleContent.cloneNode(true);
+                /* Position content at top-left */
+                #article-content {
+                    position: absolute;
+                    left: 0;
+                    top: 0;
+                    width: 100%;
+                    display: block !important;
+                }
 
-        // Remove bookmark buttons from clone
-        clone.querySelectorAll('.bookmark-section-btn').forEach(b => b.remove());
+                /* Force light mode colors for print */
+                body { background: #fff !important; color: #000 !important; }
+                #article-content { background: #fff !important; color: #1a1a1a !important; }
+                #article-content h1, #article-content h2, #article-content h3,
+                #article-content h4, #article-content h5, #article-content h6 {
+                    color: #1a1a1a !important; border-color: #ddd !important;
+                }
+                #article-content p, #article-content li, #article-content td,
+                #article-content span { color: #333 !important; }
+                #article-content strong, #article-content b { color: #1a1a1a !important; }
+                #article-content a { color: #2563eb !important; }
+                #article-content th { background: #f3f4f6 !important; color: #1a1a1a !important; }
+                #article-content table {
+                    display: table !important; white-space: normal !important; overflow: visible !important;
+                }
+                #article-content code { background: #f0f0f0 !important; color: #d63384 !important; }
+                #article-content pre { background: #f5f5f5 !important; color: #333 !important; }
+                #article-content blockquote {
+                    background: #f0f4ff !important; border-left-color: #2563eb !important; color: #333 !important;
+                }
+                #article-content hr { background: #ddd !important; }
+                .toc-card-link { background: #f8f8f8 !important; border-color: #ddd !important; color: #1a1a1a !important; }
+                .toc-card-num { background: #eef2ff !important; color: #2563eb !important; }
+                .user-highlight { background: #fff3a8 !important; border-color: #f0d34d !important; }
+                .bookmark-section-btn, .toc-card-arrow { display: none !important; }
 
-        // Add watermark
-        const watermark = document.createElement('div');
-        watermark.style.cssText = 'text-align:right;font-size:10px;color:rgba(100,100,100,.55);font-weight:600;margin-top:30px;border-top:1px solid #ddd;padding-top:8px;';
-        watermark.textContent = '© Tanvir Mahfuz';
-        clone.appendChild(watermark);
+                /* Hide UI elements */
+                #top-bar, #sidebar, #sidebar-overlay, #reading-progress,
+                #context-menu, #toast, #bookmarks-panel { display: none !important; }
+                #main-content { margin: 0 !important; padding: 0 !important; }
+                #content-area { padding: 0 !important; max-width: none !important; }
 
-        // Add header watermark
+                /* Watermarks (inside article flow) */
+                .print-wm-header, .print-wm-footer { display: block !important; visibility: visible !important; }
+                .print-wm-header {
+                    text-align: center; font-size: 8pt; color: #999 !important;
+                    font-weight: 600; letter-spacing: .1em;
+                    margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid #eee;
+                }
+                .print-wm-footer {
+                    text-align: right; font-size: 8pt; color: #888 !important;
+                    font-weight: 600; margin-top: 24px; padding-top: 8px; border-top: 1px solid #ddd;
+                }
+            }
+        `;
+        document.head.appendChild(printStyle);
+
+        // Insert watermarks INSIDE the article (flowing with content, no overlap)
         const headerWm = document.createElement('div');
-        headerWm.style.cssText = 'text-align:center;font-size:9px;color:rgba(100,100,100,.4);font-weight:600;margin-bottom:16px;letter-spacing:.1em;';
-        headerWm.textContent = 'Banking & Insurance Mid-Term — Tanvir Mahfuz';
-        clone.insertBefore(headerWm, clone.firstChild);
+        headerWm.className = 'print-wm-header';
+        headerWm.style.display = 'none'; // hidden on screen, shown by print CSS
+        headerWm.textContent = 'Banking & Insurance Mid-Term \u2014 Tanvir Mahfuz';
+        articleContent.insertBefore(headerWm, articleContent.firstChild);
 
-        const opt = {
-            margin: [12, 12, 16, 12],
-            filename: `${currentChapter.title.replace(/[^a-zA-Z0-9 ]/g, '')} - Tanvir Mahfuz.pdf`,
-            image: { type: 'jpeg', quality: 0.98 },
-            html2canvas: { scale: 2, useCORS: true },
-            jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
-            pagebreak: { mode: ['avoid-all', 'css'] }
-        };
+        const footerWm = document.createElement('div');
+        footerWm.className = 'print-wm-footer';
+        footerWm.style.display = 'none';
+        footerWm.textContent = '\u00a9 Tanvir Mahfuz';
+        articleContent.appendChild(footerWm);
 
-        html2pdf().set(opt).from(clone).save().then(() => {
-            showToast('PDF saved!');
-        }).catch((err) => {
-            console.error(err);
-            showToast('PDF generation failed');
-        });
+        showToast('Print dialog opening \u2014 select "Save as PDF"');
+
+        setTimeout(() => {
+            window.print();
+
+            // Cleanup after print dialog closes
+            setTimeout(() => {
+                if (printStyle.parentNode) printStyle.parentNode.removeChild(printStyle);
+                if (headerWm.parentNode) headerWm.parentNode.removeChild(headerWm);
+                if (footerWm.parentNode) footerWm.parentNode.removeChild(footerWm);
+            }, 500);
+        }, 200);
     }
 
     // ──────────────── CONTEXT MENU ────────────────
@@ -652,13 +712,20 @@
                     <svg class="toc-card-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
                 `;
 
-                // Smooth scroll to section on click
+                // Smooth scroll to section on click — find heading by text match
                 cardLink.addEventListener('click', (e) => {
                     e.preventDefault();
-                    if (href && href.startsWith('#')) {
-                        const target = articleContent.querySelector(href) || document.getElementById(href.slice(1));
-                        if (target) {
-                            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    const searchText = linkText.trim().toLowerCase();
+                    const allHeadings = articleContent.querySelectorAll('h1, h2, h3, h4, h5');
+                    for (const heading of allHeadings) {
+                        const hText = heading.textContent.trim().toLowerCase();
+                        if (hText === searchText || hText.includes(searchText)) {
+                            heading.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                            // Flash highlight effect
+                            heading.style.transition = 'background .3s';
+                            heading.style.background = 'var(--accent-faint)';
+                            setTimeout(() => heading.style.background = '', 1800);
+                            break;
                         }
                     }
                 });
